@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Satellite_Payload_Export>
+    <Meta_Info>
+        <SatelliteID>GF5_HighSpectra_02</SatelliteID>
+        <CaptureTime>2026-03-19T10:00:00Z</CaptureTime>
+        <Location>Singapore_NTU_Area</Location>
+    </Meta_Info>
+    <Radiometric_Calibration>
+        <Sensor_Gain_Value>1.4582</Sensor_Gain_Value> <Bias_Adjustment>0.05</Bias_Adjustment>
+    </Radiometric_Calibration>
+    <Quality_Control>
+        <CloudCover_Assessment>8.4</CloudCover_Assessment> <SunElevation>45.2</SunElevation>
+    </Quality_Control>
+</Satellite_Payload_Export>

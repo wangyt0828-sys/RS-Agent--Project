@@ -1,0 +1,15 @@
+project_name: "地质特征提取"
+
+data_io:
+  input_folder: "./data"
+  output_folder: "./output"
+  metadata_file: "metadata.xml"
+
+task_settings:
+  goal: "iron_oxide_detection"
+  cloud_threshold: 20.0
+  tile_size: 512
+
+tag_mapping:
+  gain_tags: ["Gain", "BandGain", "Sensor_Gain_Value"]
+  cloud_tags: ["CloudPercent", "CloudCover", "CloudCover_Assessment"]
